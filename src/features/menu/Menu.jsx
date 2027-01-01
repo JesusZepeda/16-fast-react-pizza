@@ -13,8 +13,8 @@ function Menu() {
     </ul>
   );
 }
-
-export async function Loader() {
+// eslint-disable-next-line react-refresh/only-export-components
+export async function loader() {
   const menu = await getMenu();
   return menu;
 }
